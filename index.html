@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Storage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <h1>Контактна книга</h1>
+
+  <div>
+    <input type="text" id="firstName" placeholder="Ім’я" />
+    <input type="text" id="lastName" placeholder="Прізвище" />
+    <input type="text" id="phone" placeholder="Телефон" />
+    <input type="email" id="email" placeholder="Email" />
+    <button onclick="addContact()">Додати</button>
+    <button onclick="updateContact()" id="saveBtn" style="display:none">Зберегти</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Ім’я</th>
+        <th>Прізвище</th>
+        <th>Телефон</th>
+        <th>Email</th>
+        <th>Дії</th>
+      </tr>
+    </thead>
+    <tbody id="contactsList"></tbody>
+  </table>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
